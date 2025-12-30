@@ -1,0 +1,7 @@
+{
+  "name": "MedShortage Insight",
+  "description": "An advanced pharmaceutical supply chain analyzer that uses AI and real-time search to diagnose the causes of medicine shortages and provide actionable insights.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
